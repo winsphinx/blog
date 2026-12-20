@@ -440,7 +440,7 @@ info &lt;span class=&#34;s2&#34;&gt;&amp;#34;已删旧产物目录：&lt;/span&g
 ok &lt;span class=&#34;s2&#34;&gt;&amp;#34;完成：&lt;/span&gt;&lt;span class=&#34;k&#34;&gt;$(&lt;/span&gt;&lt;span class=&#34;s2&#34;&gt;&amp;#34;&lt;/span&gt;&lt;span class=&#34;nv&#34;&gt;$BIN_PATH&lt;/span&gt;&lt;span class=&#34;s2&#34;&gt;&amp;#34;&lt;/span&gt; --version&lt;span class=&#34;k&#34;&gt;)&lt;/span&gt;&lt;span class=&#34;s2&#34;&gt;，备份 &lt;/span&gt;&lt;span class=&#34;nv&#34;&gt;$BIN_DIR&lt;/span&gt;&lt;span class=&#34;s2&#34;&gt;/zeroclaw-&lt;/span&gt;&lt;span class=&#34;nv&#34;&gt;$OLD_VER&lt;/span&gt;&lt;span class=&#34;s2&#34;&gt;.bak&amp;#34;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
 &lt;/div&gt;
 &lt;/div&gt;
-&lt;h3 id=&#34;几点值得记一下的&#34;&gt;几点值得记一下的&lt;/h3&gt;
+&lt;h3 id=&#34;备忘&#34;&gt;备忘&lt;/h3&gt;
 &lt;ul&gt;
 &lt;li&gt;一开始考虑是用 zeroclaw 自带的 SOP 来实现，但是 SOP 本质是让 LLM 临场探索：步骤写得再细，执行时它还是要自己判断命令、自己处理异常，每次跑的路径都不一样，不稳定。最终决定：重复性工作靠 LLM 探索不靠谱，脚本调试通了就一定正常。 &lt;br/&gt;&lt;/li&gt;
 &lt;li&gt;git log 会进 less 分页器。同步时打印上游提交，提交数超过一屏就停下等按键，&amp;ndash;yes 静默模式也一样被卡。脚本开头加一行 &lt;code&gt;export GIT_PAGER=cat&lt;/code&gt; 解决。 &lt;br/&gt;&lt;/li&gt;
